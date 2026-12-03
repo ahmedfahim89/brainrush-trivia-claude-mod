@@ -3,7 +3,7 @@ import type { EngineInterface, Register } from 'claude-code'
 
 import type { TriviaQuestion, TriviaScore, TriviaStatus } from '../types'
 
-const SITE = 'https://brainrush.integration.ninja'
+const SITE = 'https://mokhrush.online'
 const BOARD_MAX_CATEGORIES = 50 // api/questions.php
 const SEEN_MAX = 5000 // api/questions.php BOARD_MAX_SEEN
 const REFILL_BELOW = 3

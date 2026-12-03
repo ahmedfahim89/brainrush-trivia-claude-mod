@@ -1,6 +1,6 @@
 # BrainRush trivia for Claude
 
-[BrainRush](https://brainrush.integration.ninja/index.html) trivia while you wait for Claude. One plugin, two parts:
+[BrainRush](https://mokhrush.online/index.html) trivia while you wait for Claude. One plugin, two parts:
 
 - **In Claude Code** (terminal and the desktop app's Code tab): a band above the prompt shows questions while Claude is working, so the wait is a quiz instead of idle time.
 - **In Chat and Cowork** (claude.ai, the desktop app, mobile): the BrainRush Trivia connector. Ask Claude for BrainRush trivia and a multiple-choice card opens in the conversation.
@@ -29,7 +29,7 @@ Needs a recent Claude Code and internet access to the BrainRush site.
 
 ## Chat and Cowork: the trivia card
 
-The plugin includes the BrainRush Trivia connector (`https://brainrush.integration.ninja/api/mcp.php`, no sign-in). Once it is connected, ask for example "Let's play BrainRush trivia". The first time, Claude asks to show the card: choose **Allow**.
+The plugin includes the BrainRush Trivia connector (`https://mokhrush.online/api/mcp.php`, no sign-in). Once it is connected, ask for example "Let's play BrainRush trivia". The first time, Claude asks to show the card: choose **Allow**.
 
 - Each question has 3 answers, some have a picture (flags, landmarks). Tap an answer, or press **1** to **3**, to see right or wrong, then **Next question** (or Enter).
 - The card keeps a score while it is open and never repeats a question in the same card.
@@ -73,7 +73,7 @@ On a Free, Pro, Max or Ultra plan:
 
 1. Go to **Customize > Connectors**.
 2. Click **Add custom connector**.
-3. Name it `BrainRush Trivia` and enter the URL `https://brainrush.integration.ninja/api/mcp.php`.
+3. Name it `BrainRush Trivia` and enter the URL `https://mokhrush.online/api/mcp.php`.
 4. The server needs no sign-in: leave the OAuth fields under **Advanced settings** empty, or choose **No sign-in** if the dialog asks how people authenticate.
 5. Click **Add**.
 
@@ -107,7 +107,7 @@ In the desktop app's Code tab, where `/plugin` does not run: click **+** next to
 The connector is a standard MCP server with an MCP Apps card, so ChatGPT shows the same card. The plugin in this repository is for Claude only; in ChatGPT you add just the connector by its URL.
 
 1. Go to [chatgpt.com/plugins](https://chatgpt.com/plugins), click **+**, then **Add custom MCP server**.
-2. Name it `BrainRush Trivia` and enter the URL `https://brainrush.integration.ninja/api/mcp.php`.
+2. Name it `BrainRush Trivia` and enter the URL `https://mokhrush.online/api/mcp.php`.
 3. Choose no authentication, review the warning and confirm, then **Create as a plugin**.
 
 On a Business or Enterprise workspace, an admin may have to allow custom MCP servers first.
@@ -124,7 +124,7 @@ As in Claude, opening the card costs a few tokens; the questions and answers are
 
 ## Privacy
 
-The plugin and the connector (in Claude or ChatGPT) need no account and save nothing about you on the BrainRush server. Details: [BrainRush privacy policy](https://brainrush.integration.ninja/privacy.html#claude).
+The plugin and the connector (in Claude or ChatGPT) need no account and save nothing about you on the BrainRush server. Details: [BrainRush privacy policy](https://mokhrush.online/privacy.html#claude).
 
 ## License
 
